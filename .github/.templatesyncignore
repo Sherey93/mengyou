@@ -2,3 +2,9 @@
 @types
 dist
 README.md
+.claude/CLAUDE.md
+@types/function/script_button.d.ts
+src/界面示例/
+src/脚本示例/
+src/界面模板/
+实时修改导入用模板/
